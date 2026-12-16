@@ -2,9 +2,13 @@
     <string name="app_name">Omer Mazor</string>
     <string name="header">המדינה</string>
     <string name="explanation">בשבילי להיות ישראלי זה האחריות שלנו לשמור על המדינה, על הניקיון שלה והנופים שלה</string>
-    <string name="mainButton">נחש</string>
+    <string name="choose">בחר</string>
+    <string name="guess">נחש</string>
     <string name="guessTooLow">נמוך מדי</string>
     <string name="guessTooHigh">גבוה מדי</string>
     <string name="correct">צדקת</string>
+    <string name="restart">החל מחדש</string>
     <string name="mainButtonClickText">לחץ בי</string>
+    <string name="picknums1">בחר מספר מינימלי</string>
+    <string name="picknums2">בחר מספר מקסימלי</string>
 </resources>

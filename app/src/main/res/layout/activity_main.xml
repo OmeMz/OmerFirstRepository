@@ -35,7 +35,7 @@
         android:id="@+id/mainButton"
         android:layout_width="150dp"
         android:layout_height="84dp"
-        android:text="@string/mainButton"
+        android:text="fwf"
         app:layout_constraintBottom_toTopOf="@+id/subjectdescription"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
