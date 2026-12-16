@@ -27,6 +27,7 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
 
     int minimum = 0; boolean minPicked = false;
     int maximum = 0; boolean maxPicked = false;
+    boolean startPicking = true;
     boolean startGame = false;
     boolean gameEnd = false;
 
@@ -67,23 +68,33 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
                 numPicker.setMinValue(1);
                 numPicker.setMaxValue(100);
                 gameEnd = false;
+                minPicked = false;
+                maxPicked = false;
+                startPicking = false;
             }
-            if(!minPicked && !gameEnd && !startGame){
-                minPicked = true;
-                minimum = numPicker.getValue();
-                numPicker.setMinValue(minimum);
-                mainTextView.setText(R.string.picknums2);
-            }else if(!maxPicked && !gameEnd && !startGame){
-                maxPicked = true;
-                maximum = numPicker.getValue();
-                numPicker.setMaxValue(maximum);
-                mainTextView.setText(R.string.guess);
-            }else{
-                if(!gameEnd && !startGame){
-                    startGame = true;
-                    randomNum = (int)((Math.random()*(maximum - minimum)) + minimum);
-                    mainBtn.setText(Integer.toString(randomNum));
+
+
+            if(startPicking) {
+                if (!minPicked && !gameEnd && !startGame) {
+                    minPicked = true;
+                    minimum = numPicker.getValue();
+                    numPicker.setMinValue(minimum);
+                    mainTextView.setText(R.string.picknums2);
+                } else if (!maxPicked && !gameEnd && !startGame) {
+                    maxPicked = true;
+                    maximum = numPicker.getValue();
+                    numPicker.setMaxValue(maximum);
+                    mainTextView.setText(R.string.guess);
+                } else {
+                    if (!gameEnd && !startGame) {
+                        startGame = true;
+                        randomNum = (int) ((Math.random() * (maximum - minimum)) + minimum);
+                        mainBtn.setText(Integer.toString(randomNum));
+                    }
                 }
+            }else{
+                startPicking = true;
+                mainTextView.setText(R.string.picknums1);
             }
         }
 
